@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="1000" viewBox="0 0 800 1000" role="img" aria-labelledby="title desc">
+  <title id="title">Loc pentru fotografia unui viitor produs Din Casa Mare</title>
+  <desc id="desc">Imagine provizorie cu un umeraș gol, în tonuri de crem și vișiniu, folosită până la adăugarea fotografiilor reale ale produselor.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0.8" y2="1">
+      <stop offset="0" stop-color="#F6F0E6" />
+      <stop offset="0.55" stop-color="#F0E7DA" />
+      <stop offset="1" stop-color="#E8DCCB" />
+    </linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.48" r="0.55">
+      <stop offset="0" stop-color="#FCF9F4" stop-opacity="0.9" />
+      <stop offset="1" stop-color="#FCF9F4" stop-opacity="0" />
+    </radialGradient>
+  </defs>
+
+  <rect width="800" height="1000" fill="url(#bg)" />
+  <rect width="800" height="1000" fill="url(#glow)" />
+
+  <!-- Chenar discret -->
+  <rect x="30" y="30" width="740" height="940" fill="none" stroke="#6A1F2A" stroke-opacity="0.32" stroke-width="1.6" />
+  <rect x="42" y="42" width="716" height="916" fill="none" stroke="#6A1F2A" stroke-opacity="0.12" stroke-width="1" />
+
+  <!-- Motiv brodat sus -->
+  <g transform="translate(400 152)" fill="none" stroke="#6A1F2A" stroke-opacity="0.4" stroke-width="2">
+    <path d="M0 -46 12.5 -12.5 46 0 12.5 12.5 0 46 -12.5 12.5 -46 0 -12.5 -12.5Z" />
+    <path d="M0 -21 5.5 -5.5 21 0 5.5 5.5 0 21 -5.5 5.5 -21 0 -5.5 -5.5Z" />
+    <circle r="3.2" fill="#BD9052" stroke="none" />
+    <g fill="#6A1F2A" stroke="none" fill-opacity="0.4">
+      <circle cx="-78" cy="0" r="2.2" />
+      <circle cx="78" cy="0" r="2.2" />
+      <path d="M-112 0 -118 0M-106 0 -104 0M112 0 118 0M106 0 104 0" stroke="#6A1F2A" stroke-width="2" />
+    </g>
+  </g>
+
+  <!-- Umeraș gol -->
+  <g fill="none" stroke="#6A1F2A" stroke-linecap="round" stroke-linejoin="round">
+    <path
+      d="M400 500 C400 468 400 452 400 434 C400 408 430 400 430 372 C430 342 400 326 376 342 C356 355 354 380 368 396"
+      stroke-opacity="0.62"
+      stroke-width="7"
+    />
+    <path
+      d="M400 500 L138 708 C112 728 126 776 162 776 L638 776 C674 776 688 728 662 708 Z"
+      stroke-opacity="0.62"
+      stroke-width="7"
+    />
+    <path d="M304 776 H496" stroke-opacity="0.16" stroke-width="4" />
+  </g>
+
+  <!-- Text discret -->
+  <g fill="none" stroke="#6A1F2A" stroke-opacity="0.38" stroke-width="1.4">
+    <path d="M292 836 H352M448 836 H508" />
+    <path d="M400 829 407 836 400 843 393 836Z" />
+  </g>
+  <text x="400" y="900" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="700" letter-spacing="6" fill="#6A1F2A" fill-opacity="0.62">IMAGINE PRODUS</text>
+</svg>
